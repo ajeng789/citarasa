@@ -64,3 +64,16 @@ GitHub: https://github.com/ajeng789/citarasa
 ---
 
 **CitaRasa – Pilih Rasanya, Temukan Masakannya.**
+## Tampilan Website
+
+### 1. Halaman Utama
+![Halaman Utama](screenshots/home.png)
+
+### 2. Pilihan Cita Rasa
+![Pilihan Cita Rasa](screenshots/pilih-rasa.png)
+
+### 3. Hasil Rekomendasi
+![Hasil Rekomendasi](screenshots/rekomendasi.png)
+
+### 4. Detail Resep
+![Detail Resep](screenshots/detail-resep.png)
